@@ -1,0 +1,6 @@
+{
+  "name": "Forensic Prep",
+  "description": "India's first closed forensic community landing page.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
